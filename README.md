@@ -85,7 +85,7 @@ pip install numpy tensorflow matplotlib
 ## Usage
 
 ```bash
-python 3dbackpropandmaxpool.py
+python CNN_cifar10.py
 ```
 
 Training prints loss and test accuracy after each epoch:
@@ -112,4 +112,4 @@ A properly trained CNN on the full 50,000-image CIFAR-10 set with this architect
 
 This was built as a learning exercise to understand the internals of CNNs — specifically how convolution, pooling, and backpropagation work at the mathematical and programatic level without the abstraction of a framework doing it for you. The backward pass for convolutional layers is notoriously difficult to derive and implement correctly, which was the core challenge of this project.
 
-The "3D" in the class names refers to the 3-dimensional shape of the input tensors (height × width × channels), not to volumetric 3D convolution as used in video models.
+The "3D" in the class names refers to the 3-dimensional shape of the input tensors (height × width × channels), not to volumetric 3D convolution.
